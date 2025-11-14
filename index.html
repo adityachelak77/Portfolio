@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aditya Chelak Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="toggle-theme">Dark Mode</button>
+    </nav>
+
+    <section id="about">
+        <h1>About Me</h1>
+       <p>Hi, I'm Aditya Chelak — a passionate Computer Science student focused on becoming skilled in Python development and data analytics. I enjoy learning by building, whether it's developing web applications, analyzing data, or solving technical challenges step by step.</p>
+    <p>My goal is to grow into a confident developer who can create meaningful, user-friendly solutions.</p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills & Certifications</h2>
+        <div class="skills-list">
+            <div class="skill-block">
+                <h3>Technical Skills</h3>
+                <ul>
+                    <li>Web Development (HTML, CSS, JavaScript)</li>
+                    <li>Python Programming</li>
+                    <li>Data Analysis</li>
+                    <li>C++</li>
+                </ul>
+            </div>
+            <div class="skill-block">
+                <h3>Soft Skills</h3>
+                <ul>
+                    <li>Teamwork</li>
+                    <li>Adaptability</li>
+                    <li>Communication</li>
+                    <li>Problem Solving</li>
+                    <li>Time Management</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects </h2>
+        <div class="card">
+            <h3>ExamFolio – Online Examination Management System</h3>
+            <p>Developed a digital exam management platform using HTML, CSS, and JavaScript under CSVTU vocational training project.</p>
+        </div>
+        <div class="card">
+            <h3>Sales Performance Dashboard (Power BI & Python)</h3>
+            <p>Built an interactive dashboard to analyze monthly sales trends, top-performing products, and revenue insights using Power BI and Pandas.</p>
+        </div>
+        <div class="card">
+            <h3>Student Performance Analysis (Python)</h3>
+            <p>Analyzed student academic data using Pandas and Matplotlib to identify performance patterns and correlation between attendance and grades.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
